@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "": [
+            { "model": "block/potted_saplings/pond"},
+            { "model": "block/potted_saplings/pond", "y": 90 },
+            { "model": "block/potted_saplings/pond", "y": 180 },
+            { "model": "block/potted_saplings/pond", "y": 270 }
+    ]
+  }
+}

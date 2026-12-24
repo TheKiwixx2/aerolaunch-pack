@@ -1,0 +1,86 @@
+
+#APPEARANCE -- how streams look. These shape the network and channels and do NOT meaningfully
+#affect speed. Anything that changes the network (most of these) applies to NEW chunks only.
+[appearance]
+
+	[appearance.network]
+		wetnessMultiplier = 1.0
+		wetnessDryFloor = 0.02
+		growDensity = 0.75
+		minStreamLength = 50
+		minLengthScope = 2
+		lakeMinArea = 1024.0
+		lakeMaxArea = 0.0
+
+	[appearance.channel]
+		widthScale = 1.0
+		baseWidth = 0.4
+		maxWidth = 16.0
+		meanderStrength = 1.2
+		streamDepth = 0.24
+		widthFollowsSlope = 0.5
+		widthFollowsClimate = 0.5
+		widthVariation = 0.5
+		depthFollowsTerrain = 0.5
+		bendAsymmetry = 0.5
+		channelBars = 0.5
+		deltaMouths = 0.5
+		bankNoise = 0.21
+		containmentBerm = true
+
+	[appearance.banks]
+		customBanks = true
+		allWaterBanks = -1
+		bankFeatures = 3
+		vegetation = -1
+		allWaterFlora = -1
+		floraRadius = 5
+		bankGrassPercent = 20
+		biomeBoostPercent = 4
+		biomeBoostBlacklist = ""
+		underwaterFlora = -1
+		underwaterFloraPercent = 15
+		underwaterFloraBiomeBlacklist = ""
+
+	[appearance.biomes]
+		rebiomeStreams = 1
+		rebiomeLakes = 1
+
+[planning]
+	generateStreams = true
+	generateLakes = true
+	terrainAccuracyLevel = "MEDIUM"
+	riverDrainageSize = 1
+	fastChunkLoading = true
+	watershedSize = "BLOCKS_768"
+
+	[planning.where]
+		streamBiomeBlacklist = "terralith:yellowstone,terrestria:caldera,biomeswevegone:crag_gardens"
+		outletBiomes = "#minecraft:is_river,#minecraft:is_ocean,#c:is_swamp,#c:is_wet"
+		reterraforgedCompat = true
+		connectNearbyWater = false
+		connectRadius = -1
+
+[behavior]
+	vanillaWaterFlow = true
+	flowVanillaRivers = true
+	riverSeamAgreement = true
+	spillOverWater = true
+	spillOnStreamsOnly = true
+	boatsFloatOnFlowingWater = true
+	waterMobsIgnoreFlow = true
+	mobsHoldInCurrent = ""
+	mobsDriftInCurrent = ""
+	itemDriftSpeed = 1.5
+
+	[behavior.otherMods]
+		physicsModWater = 1
+		bakedFluidWhenFlowingFluids = true
+		forceBakedFluid = false
+
+[effects]
+	serverStreamParticles = true
+
+[misc]
+	welcomeMessage = false
+

@@ -1,0 +1,10 @@
+{
+    "variants": {
+        "": [
+            { "model": "block/potted_saplings/boxwood" },
+            { "model": "block/potted_saplings/boxwood", "y": 90 },
+            { "model": "block/potted_saplings/boxwood", "y": 180 },
+            { "model": "block/potted_saplings/boxwood", "y": 270 }
+        ]
+    }
+}

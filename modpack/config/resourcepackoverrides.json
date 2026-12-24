@@ -1,0 +1,43 @@
+{
+  "schema_version": 2,
+  "failed_reloads_per_session": 5,
+  "default_packs": [
+    "file/Mizunos 16 Craft JE_1.20.1-1.0_230720.zip",
+    "file/Mizunos 16 Craft JE CIT_1.20.1-1.0_230720.zip",
+    "file/Invisible Item Frame Pack_1.20.1-1.0_230720.zip",
+    "file/Mizuno Connected Texture v2.3 1.19 - 1.21.10.zip",
+    "file/Mizuno's Connected Glass.zip",
+    "continuity:default",
+    "file/Mizuno Eating Animation 1.19-1.21.3 v2.0.zip",
+    "file/Mizuno's x Storage Delight.zip",
+    "file/Mizuno's x Farmer's Delight.zip",
+    "file/candles-overhaul.zip",
+    "file/Canoe boats 1.20.1+.zip",
+    "file/Water+Improved.zip",
+    "file/better-vines.zip",
+    "file/lily-pad-overhaul.zip",
+    "file/Better+Lanterns+v1.2(mc-1.20.1).zip",
+    "file/rainbows-foliage-polytone-edition-v2.1-[1.20.1].zip",
+    "file/Fancy Crops v1.3.zip",
+    "file/Kubban's Farmland",
+    "file/Kubban's Saplings",
+    "file/Kubban's Carpets",
+    "file/Fragrant Flowers Expanded 1.1.1.zip",
+    "file/Farmer GUI 1.20.1 [1.8].zip",
+    "file/Farmer GUI - Compats  Fixes 1.5.zip",
+    "file/Bushy pink petals, wildflowers  leaf litter.zip",
+    "file/Round-Trees-8.4.zip",
+    "file/Soft-Weather-1.0-Universal.zip",
+    "file/FreshAnimations_v1.10.2.zip",
+    "file/Fresh Mob Overhaul v3.5 1.19-1.20.2.zip",
+    "file/RefinedCats_v3.0.2.zip",
+    "file/RefinedDogs_v.0.0.4.zip",
+    "obscure_tooltips/packs/vibrant_tooltips",
+    "file/Icon Xaero's 1.22.zip",
+    "file/Aurora.zip"
+  ],
+  "default_overrides": {
+    "force_compatible": true
+  },
+  "pack_overrides": {}
+}

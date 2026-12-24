@@ -1,0 +1,26 @@
+
+["Animation Settings"]
+	#Use the old animation style
+	oldAnimationStyle = false
+
+["Compatibility Settings"]
+	#Disable Naturalist's Bug Net to use Faunify's Bug Net
+	replaceNet = true
+
+["Gameplay Settings"]
+	#Percentage chance [0-100] for a Weasel to dig up a rare item [Default = 15%]
+	#Range: 0 ~ 100
+	weaselRareChance = 15
+	#Percentage chance [0-100] to roll rare archaeology loot when a Chinchilla dust bathes in Suspicious Gravel [Default = 25%]
+	#Range: 0 ~ 100
+	chinchillaRareChance = 25
+	#Minimum ticks between Hedgehog quill drops. Set both min and max to 0 to disable. [Default = 6000]
+	#Range: 0 ~ 72000
+	hedgehogQuillDropMin = 6000
+	#Maximum ticks between Hedgehog quill drops. Must be higher than min. Set both to 0 to disable. [Default = 12000]
+	#Range: 0 ~ 72000
+	hedgehogQuillDropMax = 12000
+	#Block radius [1-20] in which a Ringtail Cat can detect nearby ores [Default = 5]Keep in mind that a higher number can cause significant lag
+	#Range: 1 ~ 20
+	ringtailOreRadius = 5
+

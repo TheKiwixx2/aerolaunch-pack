@@ -1,0 +1,12 @@
+{
+    "variants": {
+        "": [
+            { "model": "block/potted_saplings/bonsai" },
+            { "model": "block/potted_saplings/bonsai", "y": 90 },
+            { "model": "block/potted_saplings/bonsai", "y": 180 },
+            { "model": "block/potted_saplings/bonsai", "y": 270 }
+        ]
+    }
+}
+
+

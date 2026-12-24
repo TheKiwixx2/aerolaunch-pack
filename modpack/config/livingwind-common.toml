@@ -1,0 +1,140 @@
+
+#Core synchronized wind simulation values.
+[wind]
+	#Lowest ordinary clear-weather base wind target.
+	#Range: 0.0 ~ 1.5
+	minimumBaseStrength = 0.04
+	#Highest ordinary clear-weather base wind target before events/weather.
+	#Range: 0.0 ~ 1.5
+	maximumBaseStrength = 0.48
+	#Simulation cap after weather, events and gusts are combined, before the global multiplier.
+	#Range: 0.25 ~ 2.5
+	maximumEffectiveStrength = 1.6
+	#Final multiplier applied to the whole synchronized wind result.
+	#1.30 makes every wind state, including extreme storms and gusts, 30% stronger.
+	#Range: 0.25 ~ 2.5
+	globalStrengthMultiplier = 1.3
+
+#How vanilla rain and thunder influence Living Wind.
+[weather]
+	#Bias added while raining. Turbulence and gusts remain irregular.
+	#Range: 0.0 ~ 1.5
+	rainStrengthBonus = 0.24
+	#Additional bias while thundering.
+	#Range: 0.0 ~ 1.5
+	thunderStrengthBonus = 0.44
+	#Chance an approaching scheduled rain transition creates a pre-storm wind front.
+	#Range: 0.0 ~ 1.0
+	preStormFrontChance = 0.58
+	#How early a pre-storm front may begin. 1000 ticks is one Minecraft hour.
+	#Range: 200 ~ 12000
+	preStormLeadTicks = 2400
+
+#Occasional naturally windy periods independent of storms.
+[events]
+	#Chance each day of a genuinely calm atmospheric profile.
+	#Calm days do not also roll a naturally windy period. Storms and commands can still bring wind.
+	#Range: 0.0 ~ 1.0
+	calmDayChance = 0.09
+	#Chance each day of a sustained breezy atmospheric profile (after the calm-day roll).
+	#Calm and breezy shares are mutually exclusive; their total should not exceed 1.0.
+	#Range: 0.0 ~ 1.0
+	breezyDayChance = 0.26
+	#Chance per Minecraft day to schedule a naturally windy period.
+	#Range: 0.0 ~ 1.0
+	windyPeriodChance = 0.55
+	#Minimum duration of a naturally windy period in ticks.
+	#Range: 200 ~ 24000
+	windyPeriodMinTicks = 3000
+	#Maximum duration of a naturally windy period in ticks.
+	#Range: 200 ~ 24000
+	windyPeriodMaxTicks = 7200
+	#Allow occasional clusters of 2-5 back-to-back natural gusts; does not change normal gust scheduling.
+	gustClustersEnabled = true
+	#Multiplier for the chance that a natural gust starts a cluster. 0 disables new clusters, 1 is the default.
+	#Range: 0.0 ~ 3.0
+	gustClusterChanceMultiplier = 1.0
+
+#Optional Overworld altitude scaling. Higher exposed terrain can experience stronger wind while the shared atmospheric direction/state remains the same.
+[altitude]
+	#Enable stronger local wind at higher Y levels in the Overworld.
+	enabled = true
+	#Y level where the minimum altitude multiplier applies. Below this height the minimum multiplier is retained.
+	#Range: -64 ~ 320
+	minimumY = 64
+	#Y level where the maximum altitude multiplier is reached. Above it the maximum multiplier is retained.
+	#Range: -64 ~ 512
+	maximumY = 192
+	#Wind multiplier at/below minimumY.
+	#Range: 0.0 ~ 3.0
+	minimumMultiplier = 1.0
+	#Wind multiplier at/above maximumY.
+	#Range: 0.0 ~ 3.0
+	maximumMultiplier = 1.35
+
+#Dimension-specific simulation. Weather bonuses are never applied in the Nether or End.
+[dimensions]
+	#DISABLED = no wind; REDUCED_GUSTY = weaker background, more pronounced gusts; NORMAL = unmodified simulation.
+	#Allowed Values: DISABLED, REDUCED_GUSTY, NORMAL
+	netherWindMode = "REDUCED_GUSTY"
+	#DISABLED = no wind; VERY_WEAK = faint air with very gradual directional shifts; NORMAL = unmodified simulation.
+	#Allowed Values: DISABLED, VERY_WEAK, NORMAL
+	endWindMode = "DISABLED"
+	#Dimension IDs with Living Wind completely disabled (e.g. modid:dimension). Overrides Nether/End settings and forced wind commands.
+	dimensionBlacklist = []
+	#Dimension modes as modid:dimension=MODE. Valid modes: NORMAL, REDUCED_GUSTY, VERY_WEAK, DISABLED. Entries override the legacy blacklist and vanilla mode values.
+	dimensionModes = []
+	#Wind behavior of dimensions not explicitly listed (vanilla Nether and End retain their previous modes until overridden).
+	#Allowed Values: NORMAL, REDUCED_GUSTY, VERY_WEAK, DISABLED
+	defaultDimensionMode = "NORMAL"
+
+#Optional Create windmill bearing compatibility. Uses real kinetic RPM and stress capacity, not visual-only animation.
+[createWindmills]
+	#Scale Create windmill bearing RPM with Living Wind. Both mods must be installed on the server; Create is optional.
+	enabled = true
+	#Minimum speed multiplier for very weak winds. At exactly zero wind, assembled bearings instead run at an absolute 0.1 RPM.
+	#Range: 0.01 ~ 2.0
+	minimumMultiplier = 0.05
+	#Generated RPM multiplier at Living Wind strength 2.0 or higher. Affects kinetic stress capacity.
+	#Range: 0.5 ~ 4.0
+	maximumMultiplier = 2.5
+	#Target RPM quantization step, preventing minor wind fluctuations from rebuilding Create kinetic networks.
+	#Range: 0.25 ~ 4.0
+	rpmStep = 1.0
+	#Minimum RPM difference required to refresh a kinetic network.
+	#Range: 0.25 ~ 8.0
+	minimumRpmChange = 1.0
+	#Maximum RPM increase/decrease in one refresh. Prevents instantaneous huge speed jumps.
+	#Range: 0.5 ~ 32.0
+	maximumChangePerUpdate = 6.0
+	#Minimum tick interval between kinetic network speed checks per bearing. 40 ticks = 2 seconds.
+	#Range: 20 ~ 200
+	updateTicks = 40
+
+#Optional Small Ships 2.0 wind integration. The ships retain their sailing physics and use Living Wind's direction/strength instead of independently generated wind.
+[smallShips]
+	#Use Living Wind as Small Ships' wind source when Small Ships is installed. Disable to restore its independent wind simulation.
+	enabled = true
+
+#Optional Realm RPG: Treasure Balloons flight integration (both loaders). Has no effect without the other mod.
+[treasureBalloons]
+	#Let Living Wind push intact Treasure Balloons in its direction, speeding them up downwind and slowing them upwind. Disable to restore the original cardinal-direction flight.
+	enabled = true
+	#Strength of wind-driven Treasure Balloon drift. 1.0 is balanced; 0 disables drift. Does not affect popped balloons.
+	#Range: 0.0 ~ 5.0
+	windMultiplier = 1.0
+
+#Low-frequency server-to-client wind synchronization.
+[network]
+	#Small wind snapshot interval. 40 ticks is every 2 seconds.
+	#Range: 10 ~ 200
+	syncIntervalTicks = 40
+
+#Optional Aleki's Nifty Ships sailing integration (Forge 1.20.1 only). Has no effect without Nifty Ships.
+[alekiShips]
+	#Let Nifty Ships use Living Wind at each ship's position. Disable to restore its registered wind provider, including any third-party provider.
+	enabled = true
+	#Convert Living Wind strength to Nifty Ships' sail wind speed. Values above 0.2 are capped by Nifty Ships. 0.20 reaches full sail speed around Living Wind strength 1.0.
+	#Range: 0.0 ~ 1.0
+	strengthScale = 0.2
+
