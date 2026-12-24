@@ -1,0 +1,10 @@
+{
+    "variants": {
+        "": [
+            { "model": "block/potted_saplings/azalea"},
+            { "model": "block/potted_saplings/azalea", "y": 90 },
+            { "model": "block/potted_saplings/azalea", "y": 180 },
+            { "model": "block/potted_saplings/azalea", "y": 270 }
+        ]
+    }
+}

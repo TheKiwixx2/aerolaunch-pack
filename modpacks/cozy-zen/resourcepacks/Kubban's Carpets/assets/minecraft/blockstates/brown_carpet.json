@@ -1,0 +1,24 @@
+{
+    "variants": {
+        "": [
+            { "model": "block/brown_carpet" },
+            { "model": "block/brown_carpet", "y": 90 },
+            { "model": "block/brown_carpet", "y": 180 },
+            { "model": "block/brown_carpet", "y": 270 },
+            { "model": "block/brown_carpet1" },
+            { "model": "block/brown_carpet1", "y": 90 },
+            { "model": "block/brown_carpet1", "y": 180 },
+            { "model": "block/brown_carpet1", "y": 270 },
+            { "model": "block/brown_carpet2" },
+            { "model": "block/brown_carpet2", "y": 90 },
+            { "model": "block/brown_carpet2", "y": 180 },
+            { "model": "block/brown_carpet2", "y": 270 },
+            { "model": "block/brown_carpet3" },
+            { "model": "block/brown_carpet3", "y": 90 },
+            { "model": "block/brown_carpet3", "y": 180 },
+            { "model": "block/brown_carpet3", "y": 270 }
+
+			]
+
+    }
+}

@@ -1,0 +1,12 @@
+{
+  "maxLeadDistance": 32,
+  "breakFromDistance": true,
+  "pullStartDistance": 10,
+  "pullStrength": 1.0,
+  "allowVillagers": false,
+  "allowHostileMobs": false,
+  "allowBoats": true,
+  "allowMinecarts": true,
+  "attachAllToFenceWhenSneaking": true,
+  "preserveLeashesAcrossChunkReloads": true
+}

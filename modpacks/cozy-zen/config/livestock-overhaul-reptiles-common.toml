@@ -1,0 +1,19 @@
+
+[Taming]
+	#The amount of food it should take to tame a reptile. This is not an exact number, but rather a chance. Default is 4.
+	"Food Needed to Tame" = 4
+
+[Breeding]
+	#Amount of Fertilized Eggs a lizard should lay after mating. Default is 3.
+	"Max Fertilized Lizard Eggs" = 3
+	#Amount of Fertilized Eggs a snake should lay after mating. Default is 3.
+	"Max Fertilized Snake Eggs" = 5
+	#Amount of Fertilized Eggs a turtle should lay after mating. Default is 3.
+	"Max Fertilized Turtle Eggs" = 3
+
+[Spawning]
+	#Chance of a grass-dwelling insect to spawn when grass is broken. Default is 0.07 (7%).
+	"Grass-Dwelling Insect Chance" = 0.07
+	#Chance of a wood-dwelling insect to spawn when logs are broken. Default is 0.10 (10%).
+	"Wood-Dwelling Insect Chance" = 0.1
+
