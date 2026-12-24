@@ -1,7 +1,0 @@
-{
-    "variants": {
-        "": [
-            { "model": "block/potted_saplings/thuja", "weight": 60 }
-        ]
-    }
-}
