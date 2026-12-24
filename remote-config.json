@@ -3,13 +3,13 @@
   "minLauncherVersion": "1.0.0",
   "texts": {
     "brandName": "AeroLaunch",
-    "heroTitle": "Pret à jouer salope ?",
+    "heroTitle": "Pret à jouer petite salope ?",
     "heroSubtitle": "Sélectionne une version, configure ton profil ou synchronise ton serveur en un clic."
   },
   "announcement": {
     "enabled": false,
     "type": "info",
-    "title": "AeroLaunch OUT NOW !",
+    "title": "",
     "message": ""
   },
   "minecraft": "1.20.1",
